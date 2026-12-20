@@ -186,7 +186,7 @@ Five end-to-end AI projects across different business domains.
 
 ### Overall Profile Progress
 
-![Overall Progress](https://img.shields.io/badge/Overall-33%25-927b5e?style=for-the-badge)
+![Overall Progress](https://img.shields.io/badge/Overall-75%25-927b5e?style=for-the-badge)
 
 </div>
 
