@@ -109,10 +109,10 @@ Five end-to-end AI projects across different business domains.
 
 | Project | Domain | Technologies |
 |---|---|---|
-| [🏥 AI-Powered Hospital Records & Appointment Assistant](YOUR_HOSPITAL_REPO_URL) | Healthcare / MCP | FastMCP, LangGraph, SQLite, SQLAlchemy, Claude Desktop |
-| [🤖 AI-Powered Recruitment & Candidate Screening](YOUR_HR_REPO_URL) | HR / Agentic AI | LangChain, LangGraph, Groq, Pydantic, HITL, Streamlit |
-| [📑 AI-Powered Insurance Policy Intelligence](YOUR_INSURANCE_REPO_URL) | Insurance / Multimodal RAG | OpenAI, LangChain, ChromaDB, Reranking |
-| [🧾 AI-Powered Invoice Document Intelligence](YOUR_INVOICE_REPO_URL) | Finance / Document AI | LangChain, OCR, FastAPI, Pandas |
+| [🏥 AI-Powered Hospital Records & Appointment Assistant](https://github.com/ramvikaspannala-rvpy/Ai-Powerd-Hospital-Records-Appointment-Management-Assistant-MCP) | Healthcare / MCP | FastMCP, LangGraph, SQLite, SQLAlchemy, Claude Desktop |
+| [🤖 AI-Powered Recruitment & Candidate Screening](https://github.com/ramvikaspannala-rvpy/Automated-Recruitment-and-Candidate-Screening-System) | HR / Agentic AI | LangChain, LangGraph, Groq, Pydantic, HITL, Streamlit |
+| [📑 AI-Powered Insurance Policy Intelligence](https://github.com/ramvikaspannala-rvpy/AI-Powerd-Insurance-Policy-Intelligence) | Insurance / Multimodal RAG | OpenAI, LangChain, ChromaDB, Reranking |
+| [🧾 AI-Powered Invoice Document Intelligence](https://github.com/ramvikaspannala-rvpy/tally-invoice-ai) | Finance / Document AI | LangChain, OCR, FastAPI, Pandas |
 | [🚗 AI-Powered Vehicle Damage Detection](https://github.com/ramvikaspannala-rvpy/AI-Powerd-vehicle-damage-detection) | Automotive / Computer Vision | YOLOv8, ONNX, OpenCV, Deep Learning |
 
 ### Project Highlights
